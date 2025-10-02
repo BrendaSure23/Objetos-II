@@ -13,7 +13,7 @@ En este enfoque, la lógica central de las transacciones (la suma/resta del sald
 * Implementa la lógica común: validación de monto y actualización del saldo (`self._saldo`).
 
 ### Clases Hijas: `CuentaAhorro` y `CuentaCorriente`
-* **Polimorfismo:** Las clases hijas sobrescriben (`override`) los métodos `depositar()` y `extraer()` para agregar su lógica específica (intereses, límites).
+* **Polimorfismo:** Las clases hijas sobrescriben los métodos `depositar()` y `extraer()` para agregar su lógica específica (intereses, límites).
 * **Uso de `super()`:** Después de aplicar su lógica particular (ej., chequear el límite de extracción o calcular el interés), llaman a los métodos de la clase padre con **`super().depositar(monto)`** o **`super().extraer(monto)`**.
 
 ### Ventaja
